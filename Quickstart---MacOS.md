@@ -3,6 +3,7 @@
 ## Supported Provisioners
 * A licensed copy of VMware Fusion
   * The [VMWare Desktop Vagrant plugin](https://www.vagrantup.com/vmware/#buy-now) is $79 and is required to use Vagrant with VMware. 
+  * Additionally, the [Vagrant VMware Utility](https://www.vagrantup.com/docs/vmware/vagrant-vmware-utility.html) must also be installed
 * Virtualbox
 
 ## Additional Required Software
@@ -11,7 +12,7 @@
 
 ## Quickstart instructions
 1. Ensure the prerequisites listed above are installed and that you meet the [system requirements](https://github.com/clong/DetectionLab/wiki#system-requirements)
-2. Clone the DetectionLab repo to your filesystem: `https://github.com/clong/DetectionLab.git`
+2. Clone the DetectionLab repo to your filesystem: `git clone https://github.com/clong/DetectionLab.git`
 3. Using a terminal, navigate to the DetectionLab repository
 4. At this point, you will need to make a decision about how you want to build the lab. There are 3 options.
 
