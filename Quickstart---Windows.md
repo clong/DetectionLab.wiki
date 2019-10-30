@@ -20,7 +20,7 @@
 ### 1. Full build from scratch
 **Expected time to completion: 3-5 hours**
 
-`user@computer: ~/DetectionLab$ ./build.ps1 <virtualbox|vmware_desktop>`
+`PS C:\DetectionLab> ./build.ps1 <virtualbox|vmware_desktop>`
 
 This is the most time consuming way to build DetectionLab, but allows for the most customization. You should only choose this option if you don't trust the pre-built boxes, have a slow internet connection, or want to make changes to the base operating system image (box).
 
@@ -33,7 +33,7 @@ The full build will do the following:
 ### 2. Vagrant-only build
 **Expected time to completion: 90-120 minutes**
 
-`user@computer: ~/DetectionLab$ ./build.ps1 <virtualbox|vmware_desktop> --vagrant-only`
+`PS C:\DetectionLab> ./build.ps1 <virtualbox|vmware_desktop> --vagrant-only`
 
 This is the fastest way to build DetectionLab locally, but assumes you have a decent internet connection. You should generally choose this option if you trust the use of the pre-built boxes hosted on Vagrant Cloud.
 
@@ -44,7 +44,7 @@ The Vagrant-only build will do the following:
 ### 3. Packer-only build
 **Expected time to completion: 2-3 hours**
 
-`user@computer: ~/DetectionLab$ ./build.ps1 <virtualbox|vmware_desktop> --packer-only`
+`PS C:\DetectionLab> ./build.ps1 <virtualbox|vmware_desktop> --packer-only`
 
 In general, this option should just be used for debugging the Packer builds and is unlikely to be useful for users looking to build Detection Lab.
 
