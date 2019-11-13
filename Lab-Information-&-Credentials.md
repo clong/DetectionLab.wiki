@@ -5,3 +5,72 @@
 * **Fleet login:** https://192.168.38.105:8412 - admin:admin123#
 * **Splunk login:** https://192.168.38.105:8000 - admin:changeme
 * **MS ATA login:** https://192.168.38.103 - wef\vagrant:vagrant
+
+## Lab Hosts
+* DC - Windows 2016 Domain Controller
+  * WEF Server Configuration GPO
+  * Powershell logging GPO
+  * Enhanced Windows Auditing policy GPO
+  * Sysmon
+  * osquery
+  * Splunk Universal Forwarder (Forwards Sysmon & osquery)
+  * Sysinternals Tools
+  * Microsft Advanced Threat Analytics Lightweight Gateway
+* WEF - Windows 2016 Server
+  * Microsoft Advanced Threat Analytics
+  * Windows Event Collector
+  * Windows Event Subscription Creation
+  * Powershell transcription logging share
+  * Sysmon
+  * osquery
+  * Splunk Universal Forwarder (Forwards WinEventLog & Powershell & Sysmon & osquery)
+  * Sysinternals tools
+* Win10 - Windows 10 Workstation
+  * Simulates employee workstation
+  * Sysmon
+  * osquery
+  * Splunk Universal Forwarder (Forwards Sysmon & osquery)
+  * Sysinternals Tools
+* Logger - Ubuntu 16.04
+  * Splunk Enterprise
+  * Fleet osquery Manager
+  * Bro
+  * Suricata
+
+## Splunk Indexes
+Index Name | Description
+-----------|------------
+osquery | osquery/Fleet result logs
+osquery-status | osquery/fleet INFO/WARN/ERROR logs
+powershell | Powershell transcription logs
+sysmon | Logs from the Sysmon service
+wineventlog | Windows Event Logs
+bro | Bro network traffic logs
+suricata | Suricata IDS logs
+threathunting | Used for the ThreatHunting app
+
+## Installed Tools on Windows
+  * Sysmon
+  * osquery
+  * AutorunsToWinEventLog
+  * Process Monitor
+  * Process Explorer
+  * PsExec
+  * TCPView
+  * Notepad++
+  * Google Chrome
+  * WinRar
+  * Mimikatz
+  * Wireshark
+  * Powersploit
+  * Atomic Red Team
+
+## Applied GPOs
+* [Custom Event Channel Permissions](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Custom%20Event%20Channel%20Permissions.htm)
+* [Default Domain Controllers Policy](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Default%20Domain%20Controllers%20Policy.htm)
+* [Default Domain Policy](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Default%20Domain%20Policy.htm)
+* [Domain Controllers Enhanced Auditing Policy](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Domain%20Controllers%20Enhanced%20Auditing%20Policy.htm)
+* [Powershell Logging](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Powershell%20Logging.htm)
+* [Servers Enhanced Auditing Policy](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Servers%20Enhanced%20Auditing%20Policy.htm)
+* [Windows Event Forwarding Server](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Windows%20Event%20Forwarding%20Server.htm)
+* [Workstations Enhanced Auditing Policy](https://rawgit.com/clong/DetectionLab/master/Vagrant/resources/GPO/reports/Workstations%20Enhanced%20Auditing%20Policy.htm)
