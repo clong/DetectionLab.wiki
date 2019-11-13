@@ -15,8 +15,12 @@ Obviously this process is extremely time consuming and tedious to repeat. Packer
 ## Packer
 At a high level, **Packer** is responsible for taking an operating system ISO and JSON configuration file as input, and generating a "Box" as output. This "Box" is essentially a compressed version of a Virtual Machine. Packer allows you to automate the installation of the operating system and can make configuration changes to the operating system as well.
 
+![Packer](https://github.com/clong/DetectionLab/blob/master/img/packer_wiki.png?raw=true)
+
 ## Vagrant
 Once Packer has completed creating a Box, **Vagrant** is able to use it to further provision (or install software) on the operating system. In the case of Detection Lab, this means installing up Splunk, Active Directory, Windows Event Forwarding, Security Tooling, and much more.
+
+![Vagrant](https://github.com/clong/DetectionLab/blob/master/img/vagrant_wiki.png?raw=true)
 
 ## Hosted Boxes
 To save people time from having to create Packer boxes, pre-created boxes for Detection Lab exist on [Vagrant Cloud](https://app.vagrantup.com/detectionlab). This means that the entire Packer part of the build process can be skipped if you are comfortable using pre-built Packer boxes. Vagrant will just download the pre-built boxes directly from Vagrant Cloud and begin provisioning them.
