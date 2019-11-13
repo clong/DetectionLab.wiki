@@ -35,4 +35,4 @@ A sample video of the setup process can be viewed here:
 [![DetectionLab - Terraform](https://i.vimeocdn.com/video/777172792_640.webp)](https://vimeo.com/331695321)
 
 ## Building your own AMIs
-For more information about creating your own AMIs (as opposed to using the pre-built ones), please read this wiki page: [TODO](TODO)
+For more information about creating your own AMIs (as opposed to using the pre-built ones), please read this wiki page: [Terraform: Building Your Own AMIs](https://github.com/clong/DetectionLab/wiki/Terraform:-Building-Your-Own-AMIs)
