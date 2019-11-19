@@ -1,7 +1,5 @@
 # Known Issues and Workarounds
 
----
-
 **Issue:** Vagrant reports: `Message: HTTPClient::KeepAliveDisconnected:` while provisioning.                     
 **Workaround:** Run `$ vagrant reload <hostname> --provision`
 
@@ -36,5 +34,3 @@ $ docker-compose start -d
 **Issue:** Your primary hard drive doesn't have enough space for DetectionLab.
 
 **Workaround:** Documented in [#48](https://github.com/clong/detectionlab/issues/48). You can change the default location for Vagrant by using the [VAGRANT_HOME](https://www.vagrantup.com/docs/other/environmental-variables.html#vagrant_home) environment variable.
-
----
