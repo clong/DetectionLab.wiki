@@ -5,6 +5,7 @@
 * **Fleet login:** https://192.168.38.105:8412 - admin:admin123#
 * **Splunk login:** https://192.168.38.105:8000 - admin:changeme
 * **MS ATA login:** https://192.168.38.103 - wef\vagrant:vagrant
+* **Guacamole login:** http://192.168.38.105:8080/guacamole - vagrant:vagrant
 
 ## Lab Hosts
 * DC - Windows 2016 Domain Controller
@@ -36,6 +37,7 @@
   * Fleet osquery Manager
   * Bro
   * Suricata
+  * Guacamole
 
 ## Splunk Indexes
 Index Name | Description
