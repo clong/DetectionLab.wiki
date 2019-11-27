@@ -1,3 +1,6 @@
+![Overview](https://github.com/clong/DetectionLab/blob/master/img/overview.jpeg?raw=true)
+(Thanks to [@MuAlharmeel](https://twitter.com/MuAlharmeel/status/1197789064587546629) for this)
+
 # Lab Information & Credentials
 
 * **Domain Name:** windomain.local
