@@ -34,3 +34,9 @@ $ docker-compose start -d
 **Issue:** Your primary hard drive doesn't have enough space for DetectionLab.
 
 **Workaround:** Documented in [#48](https://github.com/clong/detectionlab/issues/48). You can change the default location for Vagrant by using the [VAGRANT_HOME](https://www.vagrantup.com/docs/other/environmental-variables.html#vagrant_home) environment variable.
+
+---
+
+**Issue:** You're having problems running Virtualbox while Hyper-V or CredentialGuard are enabled
+
+**Workaround:** This is not a supported configuration. See https://stackoverflow.com/questions/37955942/vagrant-up-vboxmanage-exe-error-vt-x-is-not-available-verr-vmx-no-vmx-code and https://github.com/clong/DetectionLab/issues/433
