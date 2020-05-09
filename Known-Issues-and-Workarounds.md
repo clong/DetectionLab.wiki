@@ -40,3 +40,9 @@ $ docker-compose start -d
 **Issue:** You're having problems running Virtualbox while Hyper-V or CredentialGuard are enabled
 
 **Workaround:** This is not a supported configuration. See https://stackoverflow.com/questions/37955942/vagrant-up-vboxmanage-exe-error-vt-x-is-not-available-verr-vmx-no-vmx-code and https://github.com/clong/DetectionLab/issues/433
+
+---
+
+**Issue:** You see an error message like `VBoxManage: error: Unknown option: --clipboard`
+
+**Workaround:** This should be fixed in Virtualbox 6.1.4, but please see [this issue](https://github.com/clong/DetectionLab/issues/374#issuecomment-577920555) for details on how to fix this.
