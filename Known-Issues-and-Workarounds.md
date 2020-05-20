@@ -25,7 +25,7 @@
 ```
 $ docker stop $(docker ps -aq)
 $ service docker restart
-$ cd /home/vagrant/kolide-quickstart
+$ cd /opt/kolide-quickstart
 $ docker-compose start -d
 ```
 
