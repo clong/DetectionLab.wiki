@@ -13,5 +13,7 @@ If for some reason those files aren't available, you can access them directly in
 Once installed, you can query the data in Splunk with:
 `index=botsv3 earliest=0` 
 
+NOTE: I recommend bumping the RAM on logger to 8GB+ if you can. Life gets really bad when logger uses 4GB of memory and starts paging to disk :(
+
 ## Further Reading
 Read more about the BOTSv2 and BOTSv3 datasets here: https://github.com/splunk/securitydatasets 
