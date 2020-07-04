@@ -17,6 +17,7 @@
   * Powershell logging GPO
   * Enhanced Windows Auditing policy GPO
   * Sysmon
+  * Velociraptor
   * osquery
   * Splunk Universal Forwarder (Forwards Sysmon & osquery)
   * Sysinternals Tools
@@ -27,12 +28,14 @@
   * Windows Event Subscription Creation
   * Powershell transcription logging share
   * Sysmon
+  * Velociraptor
   * osquery
   * Splunk Universal Forwarder (Forwards WinEventLog & Powershell & Sysmon & osquery)
   * Sysinternals tools
 * Win10 - Windows 10 Workstation
   * Simulates employee workstation
   * Sysmon
+  * Velociraptor
   * osquery
   * Splunk Universal Forwarder (Forwards Sysmon & osquery)
   * Sysinternals Tools
@@ -42,6 +45,7 @@
   * Bro
   * Suricata
   * Guacamole
+  * Velociraptor server
 
 ## Splunk Indexes
 Index Name | Description
@@ -57,6 +61,7 @@ threathunting | Used for the ThreatHunting app
 
 ## Installed Tools on Windows
   * Sysmon
+  * Velociraptor
   * osquery
   * AutorunsToWinEventLog
   * Process Monitor
