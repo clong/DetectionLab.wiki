@@ -9,6 +9,7 @@
 * **Splunk login:** https://192.168.38.105:8000 - admin:changeme
 * **MS ATA login:** https://192.168.38.103 - wef\vagrant:vagrant
 * **Guacamole login:** http://192.168.38.105:8080/guacamole - vagrant:vagrant
+* **Velociratpr login:** https://192.168.38.105:9999 - admin:changeme
 
 ## Lab Hosts
 * DC - Windows 2016 Domain Controller
