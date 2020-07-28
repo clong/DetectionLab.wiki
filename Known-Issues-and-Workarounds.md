@@ -19,18 +19,6 @@
 
 ---
 
-**Issue:** Fleet server becomes unreachable after VM is suspended and resumed.
-
-**Workaround:** Documented in [#22](https://github.com/clong/detectionlab/issues/22). The following commands should make it reachable without deleting data:
-```
-$ docker stop $(docker ps -aq)
-$ service docker restart
-$ cd /opt/kolide-quickstart
-$ docker-compose start -d
-```
-
----
-
 **Issue:** Your primary hard drive doesn't have enough space for DetectionLab.
 
 **Workaround:** Documented in [#48](https://github.com/clong/detectionlab/issues/48). You can change the default location for Vagrant by using the [VAGRANT_HOME](https://www.vagrantup.com/docs/other/environmental-variables.html#vagrant_home) environment variable.
