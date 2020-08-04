@@ -1,5 +1,12 @@
 # Known Issues and Workarounds
 
+**Issue:** Splunk says "Your Splunk license has expired or you have exceeded your license too many times"
+**Workaround:**
+1. Make some modifications to ingest less data 
+2. Sign up for a free Splunk dev license which gives you 10GB/day ingest: https://dev.splunk.com/enterprise/dev_license/ and apply that license
+
+---
+
 **Issue:** Vagrant reports: `Message: HTTPClient::KeepAliveDisconnected:` while provisioning.                     
 **Workaround:** Run `$ vagrant reload <hostname> --provision`
 
