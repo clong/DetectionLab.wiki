@@ -19,6 +19,7 @@ above with their current state. For more information about a specific
 VM, run `vagrant status NAME`.
 ```
   - `vagrant destroy -f` - This will remove all vagrant VMs that have been created
+  - `rm -rf .vagrant` - This will remove the Vagrant metadata files 
   - `vagrant box remove detectionlab/win10`
   - `vagrant box remove detectionlab/win2016`
   - `vagrant box remove bento/ubuntu-18.04`
