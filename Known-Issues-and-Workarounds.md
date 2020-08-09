@@ -5,6 +5,8 @@
 **Workarounds:**
 1. Make some modifications to ingest less data 
 2. Sign up for a free Splunk dev license which gives you 10GB/day ingest: https://dev.splunk.com/enterprise/dev_license/ and apply that license
+3. Simply re-provision the logger host (no need to re-provision the windows hosts - they'll automatically reconnect):
+   1. `vagrant destroy -f logger; vagrant up logger`
 
 ---
 
