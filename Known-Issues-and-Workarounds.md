@@ -1,5 +1,20 @@
 # Known Issues and Workarounds
 
+**Issue:** When RDP'ing to one of the Windows hosts, you see the following error message: 
+
+> An authentication error has occurred. The function requested is not supported. This could be due to CredSSP encryption oracle remediation
+
+![](https://user-images.githubusercontent.com/22311332/86991613-c5ecbd80-c15c-11ea-8c7d-06ea933e3a84.png)
+
+**Workarounds:**
+
+From the host you are RDP'ing from, run gpedit.msc, and then browse to Computer Configuration > Administrative Templates > System > Credentials Delegation in the navigation pane. 
+Change the **Encryption Oracle Remediation** policy to Enabled, and then change **Protection Level** to **Vulnerable**.
+
+See this issue for more detail: https://github.com/clong/DetectionLab/issues/478
+
+---
+
 **Issue:** Splunk says "Your Splunk license has expired or you have exceeded your license too many times"
 
 **Workarounds:**
